@@ -1,0 +1,4 @@
+
+Django>=4.2,<5.3
+requests>=2.32
+python-dateutil>=2.9
